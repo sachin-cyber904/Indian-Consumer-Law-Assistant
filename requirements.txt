@@ -1,0 +1,21 @@
+# Core ML
+sentence-transformers>=3.0
+faiss-cpu>=1.9
+rank-bm25>=0.2.2
+numpy>=1.26
+
+# Documents (PyMuPDF is AGPL-3.0; fine for an open-source portfolio project)
+pymupdf>=1.24
+
+# LLM + config
+openai>=1.40
+python-dotenv>=1.0
+
+# Serving
+gradio>=5.0,<6.0
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+
+# Dev
+pytest>=8.0

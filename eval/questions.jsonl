@@ -1,0 +1,6 @@
+// Example format only. Replace with 30-50 questions written from YOUR PDFs (mix English and Hindi).
+// Check every reference_answer, source file name and page number against the documents before using these.
+{"question": "Within how many years must a consumer complaint be filed?", "reference_answer": "A complaint must be filed within two years from the date on which the cause of action arises (Section 69).", "source": "cpa_2019_en.pdf"}
+{"question": "Which authority does the Consumer Protection Act, 2019 establish to regulate matters relating to violation of consumer rights and unfair trade practices?", "reference_answer": "The Central Consumer Protection Authority (CCPA), established under Section 10.", "source": "cpa_2019_en.pdf"}
+{"question": "उपभोक्ता शिकायत दर्ज करने की समय सीमा क्या है?", "reference_answer": "शिकायत वाद-हेतुक उत्पन्न होने की तारीख से दो वर्ष के भीतर दर्ज की जानी चाहिए (धारा 69)।", "source": "cpa_2019_hi.pdf"}
+{"question": "केंद्रीय उपभोक्ता संरक्षण प्राधिकरण की स्थापना किस धारा के तहत की गई है?", "reference_answer": "धारा 10 के तहत केंद्रीय उपभोक्ता संरक्षण प्राधिकरण की स्थापना की गई है।", "source": "cpa_2019_hi.pdf"}
